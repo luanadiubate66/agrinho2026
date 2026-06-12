@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte: Um Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Agro Forte: Um Futuro Sustentável</h1>
+        <p>A força do campo unida à preservação ambiental para alimentar o amanhã.</p>
+    </header>
+
+    <div class="container">
+
+        <div class="section-block">
+            <div class="section-img" style="background-image: url('https://images.unsplash.com/photo-1560493450-b15b3cabd286?auto=format&fit=crop&w=600&q=80');"></div>
+            <div class="section-content">
+                <h2>Tecnologia e Inovação Verde</h2>
+                <p>
+                    A modernização do setor agrícola transformou o campo em um verdadeiro laboratório de inovação sustentável. Hoje, o uso de drones, sensores IoT e inteligência artificial permite o monitoramento em tempo real da saúde das plantações, otimizando o uso de água e reduzindo drasticamente a necessidade de defensivos químicos. Essa eficiência cirúrgica protege os ecossistemas locais e garante que cada hectare produza o máximo potencial com o menor impacto possível. O agro forte do futuro não destrói a natureza; ele se alia a ela através da ciência para gerar colheitas cada vez mais limpas e abundantes.
+                </p>
+            </div>
+        </div>
+
+        <div class="section-block reverse">
+            <div class="section-img" style="background-image: url('https://images.unsplash.com/photo-1625246333195-78d9c38ad451?auto=format&fit=crop&w=600&q=80');"></div>
+            <div class="section-content">
+                <h2>Preservação dos Recursos Naturais</h2>
+                <p>
+                    A agricultura moderna compreende que o solo vivo e a água pura são os seus maiores patrimônios. Através de práticas inovadoras como o plantio direto, a rotação de culturas e a integração lavoura-pecuária-floresta (ILPF), o produtor rural consegue regenerar áreas degradadas e sequestrar carbono da atmosfera. Proteger as fontes hídricas e manter as reservas legais de mata nativa deixaram de ser obrigações legais para se tornarem estratégias de sobrevivência econômica e ambiental. Um solo bem cuidado retém mais umidade, resiste melhor às mudanças climáticas e garante que as futuras gerações também herdem uma terra fértil e próspera.
+                </p>
+            </div>
+        </div>
+
+        <div class="section-block">
+            <div class="section-img" style="background-image: url('https://images.unsplash.com/photo-1595974482597-4b8da8879bc5?auto=format&fit=crop&w=600&q=80');"></div>
+            <div class="section-content">
+                <h2>Alimentando o Mundo com Responsabilidade</h2>
+                <p>
+                    O papel do agro sustentável vai muito além da produção de commodities; trata-se de garantir a segurança alimentar global de forma ética e justa. À medida que a população mundial cresce, o desafio de colocar comida de qualidade na mesa das pessoas exige um compromisso inabalável com o desenvolvimento social das comunidades do interior. Gerar empregos verdes, fixar o homem no campo com dignidade e valorizar a agricultura familiar são pilares essenciais dessa engrenagem. O verdadeiro sucesso da produção agrícola se mede pela capacidade de nutrir a humanidade enquanto se mantém o planeta em perfeito equilíbrio ecológico.
+                </p>
+            </div>
+        </div>
+
+        <div class="interactive-box">
+            <h2>Espaço Interativo: Teste seus conhecimentos!</h2>
+            <p>
+                O agronegócio sustentável se baseia em fatos científicos e inovação constante. Muitas pessoas ainda têm dúvidas sobre como o campo opera hoje em dia. Pensando nisso, preparamos uma pergunta interativa para você testar sua percepção sobre o agro do futuro. Clique na alternativa que você acredita ser a correta para ver o resultado na hora!
+            </p>
+            
+            <strong>Pergunta: Qual das seguintes práticas permite produzir grãos e carne na mesma área, enquanto ajuda a reflorestar e capturar carbono?</strong>
+            
+            <div class="quiz-options">
+                <button class="quiz-btn" onclick="verificarResposta(false, 'Monocultura Intensiva: Essa prática foca em apenas um produto e não integra florestas ou pecuária.')">Monocultura Intensiva</button>
+                <button class="quiz-btn" onclick="verificarResposta(true, 'Parabéns! A Integração Lavoura-Pecuária-Floresta (ILPF) otimiza o uso da terra, melhora o conforto térmico dos animais e recupera o solo de forma fantástica.')">Integração Lavoura-Pecuária-Floresta (ILPF)</button>
+                <button class="quiz-btn" onclick="verificarResposta(false, 'Queimada Controlada: Embora usada antigamente para limpar terreno, ela empobrece o solo e libera gases poluentes.')">Queimada Controlada</button>
+                <button class="quiz-btn" onclick="verificarResposta(false, 'Uso Indiscriminado de Solo: Essa ação esgota os nutrientes da terra rapidamente, indo contra a sustentabilidade.')">Uso Indiscriminado de Solo</button>
+            </div>
+
+            <div id="quiz-result"></div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Agro Forte & Sustentável. Desenvolvido para espalhar a conscientização sobre o campo do amanhã.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
